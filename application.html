@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>Attendance System</h1>
+    <p>Enter Student ID to mark attendance</p>
+  </div>
+
+  <div class="container">
+
+    <div class="box">
+      <p>Total Students</p>
+      <h2 id="total">0</h2>
+    </div>
+    <div class="box">
+      <p>Present</p>
+      <h2 id="present">0</h2>
+    </div>
+    <div class="box">
+      <p>Absent</p>
+      <h2 id="absent">0</h2>
+    </div>
+
+    <div class="card">
+      <h3>Mark Attendance</h3>
+      <input type="text" id="studentId" placeholder="Enter Student ID (e.g. S101)">
+      <button onclick="markAttendance()">Mark Present</button>
+      <p id="message"></p>
+    </div>
+
+    <div class="card">
+      <h3>Attendance List</h3>
+      <table id="attendanceTable"></table>
+      <button class="red" onclick="resetAttendance()">Reset Attendance</button>
+    </div>
+
+    <div class="card">
+      <h3>Add Student</h3>
+      <input type="text" id="newId" placeholder="Student ID">
+      <input type="text" id="newName" placeholder="Name">
+      <input type="text" id="newClass" placeholder="Class">
+      <button onclick="addStudent()">Add</button>
+      <p id="addMessage"></p>
+
+      <h3>All Students</h3>
+      <table id="studentTable"></table>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
